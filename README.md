@@ -1,3 +1,8 @@
+> THIS PROJECT IS ARCHIVED.
+> ## **Visit [Symptom-Diagnosis-Tool](https://github.com/prakgov/symptom-diagnosis-tool) for the monorepo compilation of the project.**
+
+----
+
 # Overview
 - This repository serves as a Shared Backend for Symptom Checker application.
 - Shared Backend is responsible for handling :
